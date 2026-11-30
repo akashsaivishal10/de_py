@@ -1,0 +1,17 @@
+[
+    {
+        "order_id": 101,
+        "user_id": "U001",
+        "amount": 500
+    },
+    {
+        "order_id": 102,
+        "user_id": "U002",
+        "amount": 700
+    },
+    {
+        "order_id": 103,
+        "user_id": "U003",
+        "amount": 900
+    }
+]
